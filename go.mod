@@ -1,6 +1,6 @@
 module github.com/elastic/sarama
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -10,7 +10,7 @@ require (
 	github.com/elastic/gokrb5/v8 v8.0.0-20251105095404-23cc45e6a102
 	github.com/fortytw2/leaktest v1.3.0
 	github.com/jcmturner/gofork v1.7.6
-	github.com/klauspost/compress v1.18.4
+	github.com/klauspost/compress v1.20.2
 	github.com/pierrec/lz4/v4 v4.1.25
 	github.com/rcrowley/go-metrics v0.0.0-20250401214520-65e299d6c5c9
 	github.com/stretchr/testify v1.11.1
