@@ -941,6 +941,8 @@ func (client *client) tryRefreshMetadata(topics []string, attemptsRemaining int,
 				// will still be retried, so this will not break things if the
 				// error is temporary; it will just retry at the user-configured
 				// rate, and with more informative log messages.
+				_ = broker.Close()
+				client.deregisterBroker(broker)
 				return err
 			}
 
